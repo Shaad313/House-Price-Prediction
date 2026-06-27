@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Train House Price Models",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/train.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Predict House Price",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/predict.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--bedrooms",
+        "3",
+        "--bathrooms",
+        "2",
+        "--area",
+        "1450",
+        "--parking",
+        "1",
+        "--location",
+        "Suburban",
+        "--age",
+        "8"
+      ]
+    }
+  ]
+}
